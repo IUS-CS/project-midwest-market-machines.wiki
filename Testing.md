@@ -1,12 +1,13 @@
-## Testing
+## Frontend Testing
 
-Simple Trade uses three testing tools that cover different layers of the application:
+Simple Trade uses three frontend testing tools that cover different layers of the application:
 
 | Tool | Scope | Command |
 |------|-------|---------|
 | Vitest | Unit tests for components and hooks | `npm test` |
 | Playwright Component Testing | Component-level integration tests in a real browser | `npx playwright test --workers=3 --config playwright-ct.config.cjs` |
 | Playwright E2E | Full end-to-end tests against the running app | `npx playwright test` |
+
 
 ---
 
@@ -114,3 +115,32 @@ Execute a buy trade, close the app, relaunch, and confirm the holding appears in
 
 **3. LLM chat responses**  
 The results of a local Qwen model response quality cannot be asserted deterministically. Automated tests can only verify that the chat sends a message and receives a non-empty response without error.
+
+---
+
+## Backend (C++ / CTest)
+
+Simple Trade's C++ backend is tested with Google Test and Google Mock, run through CTest.
+
+| Tool | Scope | Command |
+|------|-------|---------|
+| Google Test / CTest | Unit and integration tests for the C++ backend | `cd build && ctest --output-on-failure` |
+
+---
+
+### Running the tests
+
+```bash
+cd build
+ctest --output-on-failure
+```
+
+If the build directory does not exist yet, configure and build the project first:
+
+```bash
+cmake -B build -S .
+cmake --build build
+cd build
+ctest --output-on-failure
+```
+
