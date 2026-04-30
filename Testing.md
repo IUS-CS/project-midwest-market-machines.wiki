@@ -87,10 +87,10 @@ MarketUI/
 
 | Component / Module | Test type | What is verified |
 |--------------------|-----------|-----------------|
-| `Watchlist` | Vitest unit | Renders all six coins; fires `onCoin` on click; applies `.active` class to the selected coin. |
-| `ShowPrice` | Vitest unit | Renders the coin label and price; handles `"Loading..."` string gracefully. |
-| `CandlestickChart` | Vitest unit | Mounts without error; clears data when `coin` prop changes. |
-| `ChatBox` | Vitest unit | Toggle opens and closes the window; Send button fires; Enter key fires. |
+| `Watchlist` | Vitest logic unit | Renders all six coins; fires `onCoin` on click; applies `.active` class to the selected coin. |
+| `ShowPrice` | Vitest logic unit | Renders the coin label and price; handles `"Loading..."` string gracefully. |
+| `CandlestickChart` | Vitest logic unit | Mounts without error; clears data when `coin` prop changes. |
+| `ChatBox` | Vitest logic unit | Toggle opens and closes the window; Send button fires; Enter key fires. |
 | `useCryptoSocket` | Playwright CT | WebSocket message handling; candle map accumulation; coin switch resets state; `trade()` blocked when price is null. |
 | Full app flow | Playwright E2E | App loads; coin switching updates price and chart; Buy/Sell recorded in table. |
 
