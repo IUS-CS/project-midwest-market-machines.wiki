@@ -141,5 +141,3 @@ Watchlist --> App : "calls onCoin callback"
 | `ChatBox` | AI chat interface. Floating widget; calls LLM API (stubbed in Sprint 4). |
 | `Navbar` | Top navigation bar. Logo and placeholder links. |
 | `PurchasesTable` | Holdings table. Renders `shadcn/ui` DataTable from holdings array. |
-
----
