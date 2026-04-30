@@ -14,12 +14,12 @@
 | `CandlestickChart` | Chart renderer. Manages `lightweight-charts` lifecycle; updates live on new candles. |
 
 ---
-Who Simple Trade is for
+### Who Simple Trade is for
 Simple Trade is designed for anyone who wants a lightweight, private desktop trading workspace. It is a good fit if you:
 
-    Want live crypto market data without a browser or web app
-    Prefer keeping your trading activity entirely on your own machine
-    Are learning how to read candlestick charts and track a portfolio
+- Want live crypto market data without a browser or web app
+- Prefer keeping your trading activity entirely on your own machine
+- Are learning how to read candlestick charts and track a portfolio
 
 ## Installation
 
@@ -42,7 +42,7 @@ cmake --version  # CMake v3.24 or later required
 ### Building
 
 1. Navigate to the `MarketUI` directory for the project.
-2. If on Windows - ensure your ExecutionPolicy is set to allow scripts to be run from the terminal. You may use `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to accomplish this.
+2. If on Windows, ensure your ExecutionPolicy is set to allow scripts to be run from the terminal. You may use `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to accomplish this.
 3. Run the following commands on PowerShell if you're on Windows, or Bash if you're on Linux:
 
 PowerShell
@@ -82,6 +82,3 @@ make                                          # Make Binance_Websockets.cpp and 
 ```
 
 The application opens and begins streaming live market data from Binance immediately. No login or configuration is required.
-
----
----
