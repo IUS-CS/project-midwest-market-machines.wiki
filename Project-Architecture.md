@@ -13,6 +13,7 @@ The React frontend connects to both servers. `useCryptoSocket` is the central da
 
 <img width="1229" height="487" alt="image" src="https://github.com/user-attachments/assets/110e0d90-0660-4e79-9bc5-ae771507b7af" />
 
+
 ```
 @startuml
 skinparam classAttributeIconSize 0
@@ -124,8 +125,8 @@ PurchasesTable ..> Holding : "consumes"
 Watchlist --> App : "calls onCoin callback"
 
 @enduml
-```
 
+```
 ---
 
 ### Component Responsibility Summary
