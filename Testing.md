@@ -147,12 +147,12 @@ ctest --output-on-failure
 The `--output-on-failure` flag suppresses output for passing tests and prints it only when a test fails.
 
 ---
-
+```
 ### Test structure
 ├── SmokeTest.cpp                  # Sanity check - JSON construction and serialization
 ├── ExchangeClientTest.cpp         # Mock and live socket tests for ExchangeClient
 └── DatabaseHandlerTest.cpp        # CSV read/write and WebSocket delivery tests for Database_Handler
-
+```
 ---
 
 ### What is tested
