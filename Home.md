@@ -8,7 +8,7 @@
 | Component | Responsibility |
 |-----------|---------------|
 | `Watchlist` | The watchlist shows supported coins at a glance. Click any coin to switch the chart and price display instantly |
-| `Live Charts` | Simple Trade displays a live candlestick chart for the selected coin, build with Kline candles for better technical analysis. |
+| `Live Charts` | Simple Trade displays a live candlestick chart for the selected coin, built with Kline candles for better technical analysis. |
 | `Trade Buttons` | Use the **Buy** and **Sell** buttons to record trades for the coin selected. Simple trade tracks each transaction so your portfolio and holdings stay up to date as you trade |
 | `Holdings tracking` | The holdings table shows what coins you currently own, and the price you bought them for |
 | `CandlestickChart` | Chart renderer. Manages `lightweight-charts` lifecycle; updates live on new candles. |
