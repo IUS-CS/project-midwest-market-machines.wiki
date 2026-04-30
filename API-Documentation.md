@@ -103,7 +103,7 @@ No external props as this is the application root.
 
 | Prop | Type | Required | Description |
 |------|------|----------|-------------|
-| `price` | `number \| string` | Yes | The current price to display. |
+| `price` | `number \| string` | Yes | The current price to display. Renders as-is (e.g. `"Loading..."` is valid). |
 | `coin` | `string` | Yes | The coin symbol used as the display label (e.g. `"BTCUSDT"`). |
 
 ---
