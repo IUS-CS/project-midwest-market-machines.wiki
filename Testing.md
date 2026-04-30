@@ -110,7 +110,7 @@ Launch `Binance_Websockets.exe`, open the app, confirm the price display updates
 Automated tests clear state between runs. Verifying that `userData/holdings.csv` and `userData/transactionHistory.csv` correctly persist across app restarts requires a manual check.
 
 **Manual test plan:**  
-Execute a buy trade, close the app, relaunch, and confirm the holding appears in the portfolio table, enabled by Playwright End 2 End
+Execute a buy trade, close the app, relaunch, and confirm the holding appears in the portfolio table, enabled by Playwright End to End
 
 **3. LLM chat responses**  
 The results of a local Qwen model response quality cannot be asserted deterministically. Automated tests can only verify that the chat sends a message and receives a non-empty response without error.
