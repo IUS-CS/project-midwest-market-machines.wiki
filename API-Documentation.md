@@ -151,7 +151,7 @@ None. `ChatBox` manages its own state internally.
 
 #### `getLLMResponse(userMessage)` (stub)
 
-Currently returns a random string from a hardcoded array after a 1-second artificial delay. Replace the body of this function with a real API call (e.g. Gemini Lite) in Sprint 5.
+Currently returns a random string from a hardcoded array after a 1-second artificial delay.
 
 ---
 
