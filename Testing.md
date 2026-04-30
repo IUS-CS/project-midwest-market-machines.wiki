@@ -54,13 +54,13 @@ npx playwright test
 
 ### Generating new E2E tests with Codegen
 
-Playwright's codegen tool records user interactions and generates test code automatically. This is the recommended way to add new E2E tests:
+Playwright's codegen tool records user interactions and generates test code automatically. This is a convenient way to write code for Playwright components, and enables automated test macros that behave like real users exploring the webpage:
 
 ```bash
 npx playwright codegen localhost:5173
 ```
 
-A browser window and a Playwright Inspector window open side by side. Interact with the app in the browser - clicking, typing, navigating - and the inspector records each action as test code. Copy the generated code into a new `.spec.js` file in the `tests/` directory.
+A browser window and a Playwright Inspector window open side by side. Interact with the app in the browser, when clicking, typing, and navigating the inspector records each action as test code. Copy the generated code into a new `.spec.js` file in the `tests/` directory.
 
 ---
 
@@ -71,12 +71,14 @@ MarketUI/
 ├── src/
 │   └── components/
 │       ├── Watchlist.test.jsx        # Vitest unit - coin selection, active state
-│       ├── ShowPrice.test.jsx        # Vitest unit - price and coin label rendering
-│       ├── CandlestickChart.test.jsx # Vitest unit - chart mount, coin switching
-│       └── ChatBox.test.jsx          # Vitest unit - open/close, send message
+│       ├── ShowPrice.test.jsx         # Vitest unit - price and coin label rendering
+│       ├── CandlestickChart.test.jsx   # Vitest unit - chart mount, coin switching
+│       ├── ChatBox.test.jsx            # Vitest unit - open/close, send message
+│       └── *.spec.jsx                 # Playwright Component tests
+└── playwright-ct.config.cjs          # Playwright CT configuration
 ├── tests/
 │   └── *.spec.js                     # Playwright E2E tests
-└── playwright-ct.config.cjs          # Playwright CT configuration
+└── playwright-ct.config.cjs           # Playwright CT configuration
 ```
 
 ---
@@ -108,7 +110,7 @@ Launch `Binance_Websockets.exe`, open the app, confirm the price display updates
 Automated tests clear state between runs. Verifying that `userData/holdings.csv` and `userData/transactionHistory.csv` correctly persist across app restarts requires a manual check.
 
 **Manual test plan:**  
-Execute a buy trade, close the app, relaunch, and confirm the holding appears in the portfolio table.
+Execute a buy trade, close the app, relaunch, and confirm the holding appears in the portfolio table, enabled by Playwright End 2 End
 
-**3. LLM chat responses (Sprint 5+)**  
-Once the Gemini/Gemma API is integrated, response quality cannot be asserted deterministically. The automated test only verifies that the chat sends a message and receives a non-empty response without error.
+**3. LLM chat responses**  
+The results of a local Qwen model response quality cannot be asserted deterministically. Automated tests can only verify that the chat sends a message and receives a non-empty response without error.
