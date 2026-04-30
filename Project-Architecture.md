@@ -1,4 +1,4 @@
-## Architecture
+## Project Architecture
 
 ### Data Flow Overview
 
