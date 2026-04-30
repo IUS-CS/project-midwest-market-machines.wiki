@@ -1,4 +1,4 @@
-## 4. API Reference
+## API Reference
 
 > This section documents the public interface of each frontend component and the data hook. "Public interface" means the props a component accepts and the values a hook returns, and what you need to know to use or test each piece.
 >
@@ -92,8 +92,6 @@ No external props as this is the application root.
 
 `BTCUSDT`, `ETHUSDT`, `ADAUSDT`, `XRPUSDT`, `DOTUSDT`, `UNIUSDT`
 
-The `USDT` suffix is stripped in the display label for readability.
-
 ---
 
 ### `<ShowPrice price coin />`
@@ -105,7 +103,7 @@ The `USDT` suffix is stripped in the display label for readability.
 
 | Prop | Type | Required | Description |
 |------|------|----------|-------------|
-| `price` | `number \| string` | Yes | The current price to display. Renders as-is (e.g. `"Loading..."` is valid). |
+| `price` | `number \| string` | Yes | The current price to display. |
 | `coin` | `string` | Yes | The coin symbol used as the display label (e.g. `"BTCUSDT"`). |
 
 ---
@@ -177,5 +175,3 @@ None.
 |------|------|----------|-------------|
 | `columns` | `ColumnDef[]` | Yes | Column definitions imported from `columns.jsx`. |
 | `data` | `Holding[]` | Yes | Array of holding objects from `useCryptoSocket`. |
-
----
