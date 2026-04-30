@@ -144,3 +144,35 @@ cd build
 ctest --output-on-failure
 ```
 
+The `--output-on-failure` flag suppresses output for passing tests and prints it only when a test fails.
+
+---
+
+### Test structure
+├── SmokeTest.cpp                  # Sanity check - JSON construction and serialization
+├── ExchangeClientTest.cpp         # Mock and live socket tests for ExchangeClient
+└── DatabaseHandlerTest.cpp        # CSV read/write and WebSocket delivery tests for Database_Handler
+
+---
+
+### What is tested
+
+| Module | Test | What is verified |
+|--------|------|-----------------|
+| `SmokeTest` | `dummytest` | Framework is operational; `1 == 1`. |
+| `SmokeTest` | `JSONSuite/OnePairTest` | A JSON object can be constructed with known inputs and serialized to known output. |
+| `ExchangeClient` | `Sequence_Open_Message_Error_Close` | `HandleMessages` dispatches Open, Message, Error, and Close in the correct order to their respective callbacks. |
+| `ExchangeClient` | `Client_Processes_20_Opens` | `OnOpen` fires exactly 20 times when 20 Open messages are sent in succession. |
+| `ExchangeClient` | `Client_Processes_20_Messages` | `OnMessage` fires exactly 20 times and receives the correct payload. |
+| `ExchangeClient` | `Client_Processes_20_Closes` | `OnClose` fires exactly 20 times when 20 Close messages are sent in succession. |
+| `ExchangeClient` | `Client_Processes_20_Errors` | `OnError` fires exactly 20 times when 20 Error messages are sent in succession. |
+| `ExchangeClient` | `ClientSocketOpens` | A live socket connects to a test server and the Open callback fires within 1 second. |
+| `ExchangeClient` | `ClientSocketGetsMessage` | A live socket receives a non-empty message from the test server within 1 second. |
+| `ExchangeClient` | `ClientSocketCloses` | The Close callback fires and the socket state becomes `Closed`. |
+| `ExchangeClient` | `ClientSocketErrors` | The Error callback fires and the socket state becomes `Closed`. |
+| `Database_Handler` | `Record_A_Transaction` | A single buy transaction written via `recordTransaction()` round-trips correctly through `transactionHistory.csv`. |
+| `Database_Handler` | `Record_10_Transactions` | Ten randomized transactions (random coin, type, price, quantity) each round-trip correctly through `transactionHistory.csv`. |
+| `Database_Handler` | `Holdings_Are_Sent` | A holding written to `holdings.csv` is delivered over WebSocket with the correct coin, quantity, `dataType: "holding"`, and `last: true`. |
+| `Database_Handler` | `Transactions_Are_Sent` | A transaction written to `transactionHistory.csv` is delivered over WebSocket with all fields intact and `last: true`. |
+| `Database_Handler` | `Ten_Transactions_Are_Sent` | Ten randomized transactions are delivered over WebSocket in order, matching what was recorded. |
+| `Database_Handler` | `Sends_Historical_Data` | Historical data for all six coins is delivered over WebSocket with strictly incrementing timestamps, non-null prices, and correct `dataType: "historical"` tags. |
