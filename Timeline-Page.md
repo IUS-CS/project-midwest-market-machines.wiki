@@ -80,7 +80,6 @@ The team completed the LLM chat integration, finalized the holdings table, deliv
 - Completed the WebSocket pipeline streaming historical candlestick data to the frontend.
 - Fixed chart visibility charts remain mounted rather than unmounting when the user switches coins.
 - Completed `DatabaseHandlerTest` CTest suite covering CSV persistence and WebSocket delivery.
-- Completed Playwright component and E2E test suites for the frontend.
 - Expanded Vitest unit tests to cover all major components.
 
 **Key decisions:**
@@ -101,7 +100,7 @@ The final sprint focused on merging outstanding work, completing all documentati
 - Updated architecture page of wiki with a current PlantUML class diagram.
 - Confirmed end-to-end application startup on a clean Windows machine.
 - Rehearsed and finalized the presentation and technical demo.
-
+- Completed Playwright component and E2E test suites for the frontend.
 ---
 
 ## Feature Progression Summary
