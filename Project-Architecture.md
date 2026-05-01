@@ -145,4 +145,5 @@ Watchlist --> App : "calls onCoin callback"
 
 ### Backend Diagram
 
-<img width="1354" height="1147" alt="image" src="https://github.com/user-attachments/assets/b792a3b6-6382-420a-a377-e504c3dfa0a8" />
+<img width="832" height="802" alt="image" src="https://github.com/user-attachments/assets/cd0669d1-2b47-42e2-b795-28adf20b73e4" />
+
