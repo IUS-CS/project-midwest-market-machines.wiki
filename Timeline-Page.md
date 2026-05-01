@@ -75,7 +75,7 @@ The team designed and implemented a paper trading layer without relying on any B
 The team completed the LLM chat integration, finalized the holdings table, delivered historical data to the frontend, and brought all test layers to completion.
 
 **Completed this sprint:**
-- Connected the chatbox to a live LLM call (Gemini Lite / Gemma model).
+- Connected the chatbox to a live LLM call originally planned, Gemini Lite / Gemma model, went with Qwen2.5-1.5b local.
 - Finished the holdings table with functional buy/sell buttons.
 - Completed the WebSocket pipeline streaming historical candlestick data to the frontend.
 - Fixed chart visibility charts remain mounted rather than unmounting when the user switches coins.
