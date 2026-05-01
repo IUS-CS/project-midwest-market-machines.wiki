@@ -118,8 +118,8 @@ The final sprint focused on merging outstanding work, completing all documentati
 | Paper trading / CSV persistence | Sprint 3 | Sprint 4 |
 | Historical data delivery | Sprint 3 | Sprint 4 |
 | LLM chat integration | Sprint 3 (UI shell) | Sprint 4 |
-| DatabaseHandler tests (CTest) | Sprint 4 (Apr 29) | Sprint 4 (Apr 30) |
-| Playwright component + E2E tests | Sprint 4 (Apr 29) | Sprint 4 (Apr 30) |
+| DatabaseHandler tests (CTest) | Sprint 5 | Sprint 5  |
+| Playwright component + E2E tests | Sprint 5 | Sprint 5 |
 | Automated test coverage | Sprint 2 | Sprint 4 |
 | Architecture documentation | Sprint 3 (draft) | Sprint 5 |
 | LLM chat Finalization | Sprint 3 (UI shell) | Sprint 5 |
