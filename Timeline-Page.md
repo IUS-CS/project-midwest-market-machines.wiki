@@ -70,7 +70,7 @@ The team designed and implemented a paper trading layer without relying on any B
 
 ## Sprint 4 LLM Integration & Test Coverage
 
-**Period:** Mid Late April 2026  
+**Period:** Mid Late April 2026
 
 The team completed the LLM chat integration, finalized the holdings table, delivered historical data to the frontend, and brought all test layers to completion.
 
@@ -79,7 +79,7 @@ The team completed the LLM chat integration, finalized the holdings table, deliv
 - Finished the holdings table with functional buy/sell buttons.
 - Completed the WebSocket pipeline streaming historical candlestick data to the frontend.
 - Fixed chart visibility charts remain mounted rather than unmounting when the user switches coins.
-- Completed `DatabaseHandlerTest` CTest suite covering CSV persistence and WebSocket delivery.
+
 - Expanded Vitest unit tests to cover all major components.
 
 **Key decisions:**
@@ -101,6 +101,7 @@ The final sprint focused on merging outstanding work, completing all documentati
 - Confirmed end-to-end application startup on a clean Windows machine.
 - Rehearsed and finalized the presentation and technical demo.
 - Completed Playwright component and E2E test suites for the frontend.
+- Completed `DatabaseHandlerTest` CTest suite covering CSV persistence and WebSocket delivery.
 ---
 
 ## Feature Progression Summary
